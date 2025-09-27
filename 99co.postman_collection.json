@@ -1,0 +1,201 @@
+{
+	"info": {
+		"_postman_id": "20d6f4cc-fa7d-47c0-abfa-b18415aaf4ef",
+		"name": "99co",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "534429",
+		"_collection_link": "https://speeding-zodiac-848480.postman.co/workspace/freelance~fa89e782-63d5-4cba-a43b-d10ce1e90ecc/collection/534429-20d6f4cc-fa7d-47c0-abfa-b18415aaf4ef?action=share&source=collection_link&creator=534429"
+	},
+	"item": [
+		{
+			"name": "localhost:6000/listings",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "user_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "listing_type",
+							"value": "rent",
+							"type": "text"
+						},
+						{
+							"key": "price",
+							"value": "6000",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:6000/listings",
+					"host": [
+						"localhost"
+					],
+					"port": "6000",
+					"path": [
+						"listings"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6000/listings",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:6000/listings",
+					"host": [
+						"localhost"
+					],
+					"port": "6000",
+					"path": [
+						"listings"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6100/users",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "Aditya Okke",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:6100/users",
+					"host": [
+						"localhost"
+					],
+					"port": "6100",
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6100/users",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:6100/users",
+					"host": [
+						"localhost"
+					],
+					"port": "6100",
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6100/users/1",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:6100/users/1",
+					"host": [
+						"localhost"
+					],
+					"port": "6100",
+					"path": [
+						"users",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6200/public-api/listings",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:6200/public-api/listings",
+					"host": [
+						"localhost"
+					],
+					"port": "6200",
+					"path": [
+						"public-api",
+						"listings"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:6200/public-api/users",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "User123",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:6200/public-api/users",
+					"host": [
+						"localhost"
+					],
+					"port": "6200",
+					"path": [
+						"public-api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
